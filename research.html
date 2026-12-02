@@ -105,7 +105,6 @@
           <h3 class="entry-title">
             Graph Attention Network for Node Regression on Random Geometric Graphs
             with Erd&#337;s&ndash;R&eacute;nyi Contamination
-            <span class="badge">Submitted, AISTATS 2027</span>
           </h3>
           <p class="entry-people"><strong>Somak Laha</strong>, Suqi Liu, Morgane Austern</p>
           <p>
@@ -157,19 +156,49 @@
 
       <article class="entry">
         <div class="entry-meta">
-          <div class="entry-kind">In progress</div>
-          <div class="entry-when">2026 &ndash;</div>
+          <div class="entry-kind">Preprint</div>
+          <div class="entry-when">Dec 2026</div>
         </div>
         <div>
-          <h3 class="entry-title">Gaussian coupling bounds with explicit constants via Stein kernels</h3>
-          <p class="entry-people">With Prof. Morgane Austern, Harvard University</p>
+          <h3 class="entry-title">
+            A Novel Transport Divergence with Applications to Strong Coupling
+            Inequalities and Efficient Concentration Inequalities
+          </h3>
+          <p class="entry-people"><strong>Somak Laha</strong>, Morgane Austern</p>
           <p>
-            How close is a normalized sum to the Gaussian it is quantile-coupled
-            with? Using Stein kernels, we prove non-asymptotic tail bounds on the
-            gap with explicit constants and the same tail shape as its limit.
-            When the third moment vanishes, second-order Stein kernels give a
-            tighter tail approximation, at rate 1/n up to a log factor.
+            Let <em>S<sub>n</sub></em> = <em>f<sub>n</sub></em>(<em>X</em><sub>1</sub>, &hellip;, <em>X<sub>n</sub></em>)
+            be a centered, unit-variance statistic of independent random variables that is
+            asymptotically normal. We study two related problems: strong coupling inequalities,
+            which bound P(<em>S<sub>n</sub></em> &minus; <em>G</em> &ge; <em>t</em>) for a suitable
+            coupling of <em>S<sub>n</sub></em> with a standard Gaussian <em>G</em>, and efficient
+            concentration inequalities, which are valid in finite samples and asymptotically tight.
+            Existing strong coupling bounds depend on unknown or overly large constants, apply mostly
+            to linear statistics, and generally keep an <em>n</em><sup>&minus;1/2</sup> rate even when
+            faster convergence is possible, such as when the third moment vanishes.
           </p>
+          <p>
+            We introduce the excess Wasserstein divergence, which measures the transport cost only
+            when it exceeds a threshold <em>x</em>. Controlling it directly gives sharper bounds than
+            controlling the Wasserstein-<em>p</em> distance or exponential moments of the coupling
+            error. It is not symmetric and does not satisfy the triangle inequality, so we
+            interpolate jointly in <em>x</em> and the distribution of <em>S<sub>n</sub></em> to obtain
+            score bounds for it, and combine these with Stein's method.
+          </p>
+          <p>
+            This gives computable strong coupling inequalities in three settings: statistics with
+            bounded differences; statistics admitting a first-order Stein kernel with sub-Gaussian
+            increments, such as linear eigenvalue statistics of random matrices; and statistics with
+            vanishing third moment admitting first- and second-order Stein kernels, where the coupling
+            rate is the nearly optimal (log <em>n</em>)/<em>n</em>. For bounded differences we also
+            obtain computable tail and quantile bounds, and an empirical concentration inequality that
+            needs only deterministic bounds on the differences and does not require the variance of
+            <em>S<sub>n</sub></em> to be known.
+          </p>
+          <!-- add once arXiv assigns the ID:
+          <div class="entry-links">
+            <a href="https://arxiv.org/abs/XXXX.XXXXX">arXiv:XXXX.XXXXX</a>
+            <a href="https://arxiv.org/pdf/XXXX.XXXXX">PDF</a>
+          </div> -->
         </div>
       </article>
 
