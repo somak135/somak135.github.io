@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Join a Tabbit group</title>
+  <link rel="stylesheet" href="/tabbit/style.css">
+</head>
+<body>
+<main>
+  <nav><a href="/tabbit/">Tabbit</a><a href="/tabbit/privacy/">Privacy policy</a></nav>
+
+  <h1>You're invited to a Tabbit group</h1>
+  <p>If Tabbit is installed on this phone, this link normally opens it straight away. If you're seeing this page
+  instead:</p>
+  <div class="card">
+    <ol>
+      <li>Install Tabbit from <a href="/tabbit/">the Tabbit page</a>, if you haven't.</li>
+      <li>Open Tabbit, sign in, tap <strong>Join</strong>, and paste this invite code:</li>
+    </ol>
+    <span id="code" class="code">(no invite code in this link)</span>
+    <button id="copy" class="button" type="button" hidden>Copy code</button>
+  </div>
+  <p class="small">The code holds no secret: only people the group's creator added can open the group. The code is
+  part of the link after the "#", which your browser never sends to this website.</p>
+</main>
+<script src="/tabbit/join.js"></script>
+</body>
+</html>
